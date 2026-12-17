@@ -4,5 +4,5 @@
 deployment:
   tasks:
     - export DEPLOYPATH=/home/rydfzlia/public_html/
-    - /bin/cp -R index.html 404.html .htaccess robots.txt sitemap.xml $DEPLOYPATH
+    - /bin/cp -R index.html 404.html .htaccess robots.txt sitemap.xml site.webmanifest $DEPLOYPATH
     - /bin/cp -R css js img fonts $DEPLOYPATH

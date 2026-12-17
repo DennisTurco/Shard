@@ -7,10 +7,17 @@ RewriteCond %{HTTP_HOST} !^www\. [NC]
 RewriteCond %{HTTP_HOST} ^(?:www\.)?(.+)$ [NC]
 RewriteRule ^ https://www.%1%{REQUEST_URI} [L,R=301]
 
-# I vecchi URL di WordPress (articoli, wp-admin...) mandano alla home
-RewriteRule ^(wp-admin|wp-content|wp-includes|wp-login\.php|category|tag|author|feed)(/.*)?$ / [L,R=301]
+# /index.html -> / (un solo indirizzo per la home, niente contenuti duplicati)
+RewriteCond %{THE_REQUEST} \s/index\.html[\s?] [NC]
+RewriteRule ^index\.html$ / [L,R=301]
+
+# Vecchi URL di WordPress: "410 Gone" dice a Google che non esistono più,
+# così toglie dai risultati i vecchi articoli più in fretta di un semplice 404
+RewriteRule ^(wp-admin|wp-content|wp-includes|wp-json|wp-login\.php|xmlrpc\.php|category|tag|author|feed|comments)(/.*)?$ - [G,L]
+RewriteRule ^\d{4}/\d{2}/ - [G,L]
 
 ErrorDocument 404 /404.html
+ErrorDocument 410 /404.html
 
 # Materiale di partenza e file di progetto: mai pubblici, anche se caricati per sbaglio
 RedirectMatch 404 ^/(risorse/|README\.md)
@@ -27,11 +34,12 @@ Options -Indexes
   ExpiresByType image/png "access plus 1 month"
   ExpiresByType image/webp "access plus 1 month"
   ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType application/manifest+json "access plus 1 week"
   ExpiresByType text/html "access plus 0 seconds"
 </IfModule>
 
 <IfModule mod_deflate.c>
-  AddOutputFilterByType DEFLATE text/html text/css application/javascript image/svg+xml
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript image/svg+xml application/xml application/manifest+json
 </IfModule>
 
 <IfModule mod_headers.c>

@@ -3,17 +3,80 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Shard - Hardware &amp; Software | Assistenza PC, reti, siti web e software</title>
-  <meta name="description" content="Shard - Hardware & Software: assistenza tecnica PC, assemblaggio computer su misura, reti, siti web, software e stampa 3D.">
+  <title>Shard | Assistenza PC, computer su misura e siti web</title>
+  <meta name="description" content="Assistenza PC hardware e software in laboratorio e da remoto, computer assemblati su misura, reti, siti web e applicazioni. Preventivo gratuito e senza impegno.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://www.shardpc.it/">
-  <meta property="og:title" content="Shard - Hardware & Software">
-  <meta property="og:description" content="Assistenza tecnica, PC su misura, reti, siti web, software e stampa 3D.">
+
+  <!-- Anteprima su social e app di messaggistica -->
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:site_name" content="Shard - Hardware &amp; Software">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.shardpc.it/">
+  <meta property="og:title" content="Shard | Assistenza PC, computer su misura e siti web">
+  <meta property="og:description" content="Assistenza hardware e software, PC su misura, reti, siti web e applicazioni. Preventivo gratuito.">
   <meta property="og:image" content="https://www.shardpc.it/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo Shard - Hardware &amp; Software">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Dati strutturati per Google (schema.org) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://www.shardpc.it/#website",
+        "url": "https://www.shardpc.it/",
+        "name": "Shard - Hardware & Software",
+        "inLanguage": "it-IT",
+        "publisher": { "@id": "https://www.shardpc.it/#org" }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://www.shardpc.it/#org",
+        "name": "Shard - Hardware & Software",
+        "alternateName": "Shard PC",
+        "url": "https://www.shardpc.it/",
+        "logo": "https://www.shardpc.it/img/logo.png",
+        "image": "https://www.shardpc.it/img/og-image.jpg",
+        "email": "info@shardpc.it",
+        "description": "Assistenza PC hardware e software, computer assemblati su misura, reti, siti web, applicazioni e stampa 3D.",
+        "founder": { "@type": "Person", "name": "Francesco Cassola" },
+        "knowsLanguage": "it",
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Servizi Shard",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Assemblaggio computer su misura" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Assistenza hardware e software", "description": "In laboratorio e da remoto" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Progettazione siti internet" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Progettazione applicazioni desktop" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Predisposizione di reti" } }
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.shardpc.it/#faq",
+        "mainEntity": [
+          { "@type": "Question", "name": "Fate assistenza anche da remoto?", "acceptedAnswer": { "@type": "Answer", "text": "Sì. Molti problemi software si risolvono da remoto, senza spostare il computer. Per i guasti hardware lavoriamo in laboratorio." } },
+          { "@type": "Question", "name": "Assemblate PC da gaming e da ufficio?", "acceptedAnswer": { "@type": "Answer", "text": "Sì. Scegliamo i componenti in base a come userai il computer e al budget, poi lo assembliamo, lo configuriamo e lo testiamo prima della consegna." } },
+          { "@type": "Question", "name": "Quanto costa un sito web?", "acceptedAnswer": { "@type": "Answer", "text": "Dipende da cosa ti serve: il preventivo è gratuito e senza impegno. Dopo la pubblicazione la prima settimana di modifiche è inclusa; se vuoi, possiamo occuparci noi della manutenzione con un abbonamento mensile." } },
+          { "@type": "Question", "name": "Dominio e hosting sono inclusi?", "acceptedAnswer": { "@type": "Answer", "text": "Il dominio è un costo annuale a parte. L'hosting è incluso per i siti a basso traffico, mentre per quelli ad alto traffico ha un costo mensile. Trovi tutto nel preventivo, senza sorprese." } },
+          { "@type": "Question", "name": "Posso avere un programma su misura per la mia attività?", "acceptedAnswer": { "@type": "Answer", "text": "Sì. Sviluppiamo applicazioni desktop su misura; abbiamo anche programmi già pronti come Backup Manager, RemindMe, Transcriptor e Calendar Manager." } }
+        ]
+      }
+    ]
+  }
+  </script>
+
   <meta name="theme-color" content="#121212">
   <link rel="icon" href="img/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
   <link rel="preload" href="fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -28,10 +91,10 @@
     <button class="nav-toggle" aria-label="Apri il menù" aria-expanded="false" aria-controls="menu">☰</button>
     <nav id="menu" class="menu">
       <a href="#servizi">Servizi</a>
-      <a href="#siti">Siti web</a>
       <a href="#software">Software</a>
       <a href="#lavori">Lavori</a>
       <a href="#chi-siamo">Chi siamo</a>
+      <a href="#faq">FAQ</a>
       <a href="#contatti" class="btn btn-small">Contattaci</a>
     </nav>
   </div>
@@ -43,130 +106,89 @@
   <section class="hero">
     <div class="container hero-grid">
       <div>
-      <p class="eyebrow">Hardware &amp; Software</p>
-      <h1>Il tuo PC, la tua rete e il tuo sito,<br>seguiti da persone vere.</h1>
-      <p class="lead">Computer su misura, assistenza hardware e software, reti, siti web e applicazioni. Un piccolo team che risolve i problemi e ti spiega cosa ha fatto.</p>
+      <p class="eyebrow">Shard · Hardware &amp; Software</p>
+      <h1>Assistenza PC, computer su misura e siti web,<br>seguiti da persone vere.</h1>
+      <p class="lead">Riparazione e assistenza hardware e software in laboratorio e da remoto, PC assemblati su misura, reti, siti web e applicazioni. Un piccolo team che risolve i problemi e ti spiega cosa ha fatto.</p>
       <div class="hero-actions">
         <a href="#contatti" class="btn">Chiedi assistenza</a>
         <a href="#servizi" class="btn btn-ghost">Scopri i servizi</a>
       </div>
       </div>
-      <img class="hero-logo" src="img/logo.png" alt="Logo Shard" width="480" height="399">
+      <img class="hero-logo" src="img/logo.png" alt="Logo Shard - Hardware &amp; Software" width="480" height="399" fetchpriority="high">
     </div>
   </section>
 
   <!-- SERVIZI -->
   <section id="servizi" class="section">
     <div class="container">
-      <h2>Servizi</h2>
+      <h2>Servizi informatici</h2>
       <p class="section-lead">Dal guasto improvviso al progetto su misura, in laboratorio e da remoto.</p>
       <div class="grid grid-3">
         <article class="card">
-          <div class="icon">🖥️</div>
+          <div class="icon" aria-hidden="true">🖥️</div>
           <h3>Assemblaggio computer</h3>
           <p>Assembliamo computer su misura per ogni esigenza, con componenti e prestazioni adeguate alle richieste dei nostri clienti.</p>
+          <a class="btn btn-small card-cta" href="mailto:info@shardpc.it?subject=Preventivo%20PC%20su%20misura&amp;body=Ciao%2C%20vorrei%20un%20preventivo%20per%20un%20PC%20assemblato%20su%20misura.%0A%0AUtilizzo%20%28gaming%2C%20lavoro%2C%20ufficio...%29%3A%20%0ABudget%20indicativo%3A%20%0AComponenti%20che%20ho%20gi%C3%A0%20%28monitor%2C%20periferiche...%29%3A%20%0A%0AGrazie%21">✉️ Richiedi preventivo</a>
         </article>
         <article class="card">
-          <div class="icon">🛠️</div>
+          <div class="icon" aria-hidden="true">🛠️</div>
           <h3>Assistenza hardware e software</h3>
           <p>Offriamo supporto tecnico rapido ed efficace per la risoluzione di problemi, in laboratorio e da remoto.</p>
+          <a class="btn btn-small card-cta" href="mailto:info@shardpc.it?subject=Richiesta%20assistenza%20hardware%2Fsoftware&amp;body=Ciao%2C%20avrei%20bisogno%20di%20assistenza.%0A%0ADispositivo%20%28PC%20fisso%2C%20portatile%2C%20marca%2Fmodello%29%3A%20%0AProblema%3A%20%0APreferisco%3A%20in%20laboratorio%20%2F%20da%20remoto%0A%0AGrazie%21">✉️ Chiedi assistenza</a>
         </article>
         <article class="card">
-          <div class="icon">🌐</div>
+          <div class="icon" aria-hidden="true">🌐</div>
           <h3>Progettazione siti internet</h3>
           <p>Progettiamo siti web moderni, funzionali e responsive, pensati per valorizzare l'immagine e la presenza online dei nostri clienti.</p>
+          <a class="btn btn-small card-cta" href="mailto:info@shardpc.it?subject=Preventivo%20sito%20web&amp;body=Ciao%2C%20vorrei%20un%20preventivo%20per%20un%20sito%20web.%0A%0AAttivit%C3%A0%3A%20%0ACosa%20deve%20contenere%20%28men%C3%B9%2C%20prenotazioni%2C%20galleria...%29%3A%20%0AHo%20gi%C3%A0%20un%20dominio%3A%20s%C3%AC%20%2F%20no%0A%0AGrazie%21">✉️ Richiedi preventivo</a>
         </article>
         <article class="card">
-          <div class="icon">🧩</div>
+          <div class="icon" aria-hidden="true">🧩</div>
           <h3>Progettazione applicazioni</h3>
           <p>Sviluppiamo applicazioni desktop pensate e progettate per rispecchiare le esigenze e le richieste dei nostri clienti.</p>
+          <a class="btn btn-small card-cta" href="mailto:info@shardpc.it?subject=Preventivo%20applicazione%20su%20misura&amp;body=Ciao%2C%20vorrei%20un%20preventivo%20per%20un%27applicazione%20su%20misura.%0A%0AAttivit%C3%A0%3A%20%0ACosa%20dovrebbe%20fare%20il%20programma%3A%20%0A%0AGrazie%21">✉️ Richiedi preventivo</a>
         </article>
         <article class="card">
-          <div class="icon">📡</div>
+          <div class="icon" aria-hidden="true">📡</div>
           <h3>Predisposizione di reti</h3>
           <p>Progettiamo e installiamo reti informatiche sicure e performanti, per ogni esigenza.</p>
+          <a class="btn btn-small card-cta" href="mailto:info@shardpc.it?subject=Preventivo%20rete&amp;body=Ciao%2C%20vorrei%20un%20preventivo%20per%20una%20rete.%0A%0ACasa%20o%20ufficio%3A%20%0ANumero%20di%20stanze%20%2F%20dispositivi%3A%20%0AProblema%20attuale%20%28Wi-Fi%20che%20non%20arriva%2C%20rete%20lenta...%29%3A%20%0A%0AGrazie%21">✉️ Richiedi preventivo</a>
         </article>
         <article class="card">
-          <div class="icon">🧊</div>
+          <div class="icon" aria-hidden="true">🧊</div>
           <h3>Stampa 3D <span class="badge">In arrivo</span></h3>
           <p>Forniamo servizi di stampa 3D per prototipi e oggetti personalizzati, con precisione e materiali di qualità.</p>
+          <a class="btn btn-small card-cta" href="mailto:info@shardpc.it?subject=Informazioni%20stampa%203D&amp;body=Ciao%2C%20vorrei%20informazioni%20sul%20servizio%20di%20stampa%203D.%0A%0ACosa%20vorrei%20stampare%3A%20%0ADimensioni%20indicative%3A%20%0A%0AGrazie%21">✉️ Chiedi informazioni</a>
         </article>
       </div>
-    </div>
-  </section>
-
-  <!-- SITI WEB -->
-  <section id="siti" class="section section-alt">
-    <div class="container">
-      <h2>Siti web</h2>
-      <p class="section-lead">Realizziamo il sito su misura: semplice, bello da vedere e comodo anche da telefono. Il preventivo è gratuito. Dopo la pubblicazione puoi scegliere se seguirlo tu o affidarlo a noi.</p>
-      <div class="grid grid-4">
-        <article class="card plan">
-          <h3>Gratuito</h3>
-          <p class="price">0 €<span>/mese</span></p>
-          <ul>
-            <li>Modifiche a testi, colori e sezioni previste</li>
-            <li>Solo nella prima settimana dopo la pubblicazione</li>
-          </ul>
-        </article>
-        <article class="card plan">
-          <h3>Base</h3>
-          <p class="price">7 €<span>/mese</span></p>
-          <ul>
-            <li>Risposta entro 72 ore</li>
-            <li>Testi e colori illimitati</li>
-            <li>1 modifica minore al mese</li>
-            <li>Controllo trimestrale</li>
-          </ul>
-        </article>
-        <article class="card plan plan-featured">
-          <h3>Premium</h3>
-          <p class="price">12 €<span>/mese</span></p>
-          <ul>
-            <li>Risposta entro 48 ore</li>
-            <li>Performance e monitoraggio</li>
-            <li>Bug e aggiornamenti di sicurezza</li>
-            <li>Fino a 2 modifiche minori al mese</li>
-            <li>Controllo mensile</li>
-          </ul>
-        </article>
-        <article class="card plan">
-          <h3>VIP</h3>
-          <p class="price">20 €<span>/mese</span></p>
-          <ul>
-            <li>Risposta entro 24 ore</li>
-            <li>Modifiche illimitate a sezioni e pagine esistenti</li>
-            <li>Fino a 2 nuove sezioni o pagine al mese</li>
-            <li>SEO avanzato con report mensile</li>
-            <li>Controllo settimanale</li>
-          </ul>
-        </article>
-      </div>
-      <p class="note">Esclusi dai pacchetti: dominio 20 €/anno; hosting incluso per i siti a basso traffico, 20 €/mese per quelli ad alto traffico (25 €/mese senza pacchetto). Quello che non è incluso si preventiva a parte.</p>
     </div>
   </section>
 
   <!-- SOFTWARE -->
-  <section id="software" class="section">
+  <section id="software" class="section section-alt">
     <div class="container">
-      <h2>Software</h2>
+      <h2>Software e applicazioni</h2>
       <p class="section-lead">Programmi sviluppati da noi, che usiamo ogni giorno e che puoi avere anche tu.</p>
       <div class="grid grid-2">
         <article class="card">
           <h3>Backup Manager</h3>
           <p>Backup automatici dei tuoi file importanti, senza doverci pensare. Perché il PC prima o poi si rompe, i dati no.</p>
+          <a class="btn btn-small card-cta" href="mailto:info@shardpc.it?subject=Informazioni%20Backup%20Manager&amp;body=Ciao%2C%20vorrei%20avere%20informazioni%20su%20Backup%20Manager%20%28prezzo%2C%20funzionalit%C3%A0%2C%20installazione%29.%0A%0AUso%3A%20personale%20%2F%20attivit%C3%A0%0A%0AGrazie%21">✉️ Richiedi informazioni</a>
         </article>
         <article class="card">
           <h3>RemindMe</h3>
           <p>Promemoria e scadenze sempre sotto controllo, direttamente sul tuo computer.</p>
+          <a class="btn btn-small card-cta" href="mailto:info@shardpc.it?subject=Informazioni%20RemindMe&amp;body=Ciao%2C%20vorrei%20avere%20informazioni%20su%20RemindMe%20%28prezzo%2C%20funzionalit%C3%A0%2C%20installazione%29.%0A%0AUso%3A%20personale%20%2F%20attivit%C3%A0%0A%0AGrazie%21">✉️ Richiedi informazioni</a>
         </article>
         <article class="card">
           <h3>Transcriptor</h3>
           <p>Trascrive in automatico audio e riunioni in testo, così non devi prendere appunti.</p>
+          <a class="btn btn-small card-cta" href="mailto:info@shardpc.it?subject=Informazioni%20Transcriptor&amp;body=Ciao%2C%20vorrei%20avere%20informazioni%20su%20Transcriptor%20%28prezzo%2C%20funzionalit%C3%A0%2C%20installazione%29.%0A%0AUso%3A%20personale%20%2F%20attivit%C3%A0%0A%0AGrazie%21">✉️ Richiedi informazioni</a>
         </article>
         <article class="card">
           <h3>Calendar Manager</h3>
           <p>Gestione dei dati del calendario, con app desktop e accesso dal web.</p>
+          <a class="btn btn-small card-cta" href="mailto:info@shardpc.it?subject=Informazioni%20Calendar%20Manager&amp;body=Ciao%2C%20vorrei%20avere%20informazioni%20su%20Calendar%20Manager%20%28prezzo%2C%20funzionalit%C3%A0%2C%20installazione%29.%0A%0AUso%3A%20personale%20%2F%20attivit%C3%A0%0A%0AGrazie%21">✉️ Richiedi informazioni</a>
         </article>
       </div>
       <p class="note">Ti serve qualcosa di diverso? Sviluppiamo anche <strong>software su misura</strong>: <a href="#contatti">raccontaci cosa ti serve</a>.</p>
@@ -174,21 +196,28 @@
   </section>
 
   <!-- LAVORI -->
-  <section id="lavori" class="section section-alt">
+  <section id="lavori" class="section">
     <div class="container">
-      <h2>Alcuni lavori</h2>
-      <div class="grid grid-3">
-        <a class="card card-link" href="https://www.fusacafe.it" target="_blank" rel="noopener">
+      <h2>Alcuni lavori realizzati</h2>
+      <div class="grid grid-4">
+        <a class="card card-link" href="https://www.fusacafe.it" target="_blank" rel="noopener" title="Sito di Fusa &amp; Caffè realizzato da Shard">
           <p class="tag">Sito web</p>
           <h3>Fusa &amp; Caffè</h3>
           <p>Sito della caffetteria: menù, orari e contatti, curato anche dopo la pubblicazione.</p>
           <span class="more">Visita il sito →</span>
         </a>
-        <article class="card">
+        <a class="card card-link" href="https://www.danimagined.com" target="_blank" rel="noopener" title="Sito di Danimagined realizzato da Shard">
           <p class="tag">Sito web</p>
           <h3>Danimagined</h3>
-          <p>Sito vetrina realizzato nel 2026.</p>
-        </article>
+          <p>Portfolio di illustrazione e concept art fantasy su commissione, con galleria e richiesta di preventivo.</p>
+          <span class="more">Visita il sito →</span>
+        </a>
+        <a class="card card-link" href="https://www.dennisturco.com/it" target="_blank" rel="noopener" title="Portfolio di Dennis Turco">
+          <p class="tag">Sito web · Portfolio</p>
+          <h3>Dennis Turco</h3>
+          <p>Portfolio personale di Dennis, lo sviluppatore del team: progetti, competenze e contatti, in italiano e inglese.</p>
+          <span class="more">Visita il sito →</span>
+        </a>
         <article class="card">
           <p class="tag">Assemblaggio</p>
           <h3>PC su misura</h3>
@@ -204,7 +233,7 @@
   </section>
 
   <!-- CHI SIAMO -->
-  <section id="chi-siamo" class="section">
+  <section id="chi-siamo" class="section section-alt">
     <div class="container">
       <h2>Chi siamo</h2>
       <p class="section-lead">Shard è un piccolo team di appassionati di tecnologia. Ognuno segue la sua parte, così parli sempre con chi sa davvero di cosa si tratta.</p>
@@ -236,6 +265,35 @@
         <article class="card person"><h3>Nome</h3><p class="role">Zona</p></article>
       </div>
       -->
+    </div>
+  </section>
+
+  <!-- DOMANDE FREQUENTI (tenere allineate con il FAQPage nel <head>) -->
+  <section id="faq" class="section">
+    <div class="container">
+      <h2>Domande frequenti</h2>
+      <div class="faq">
+        <details>
+          <summary>Fate assistenza anche da remoto?</summary>
+          <p>Sì. Molti problemi software si risolvono da remoto, senza spostare il computer. Per i guasti hardware lavoriamo in laboratorio.</p>
+        </details>
+        <details>
+          <summary>Assemblate PC da gaming e da ufficio?</summary>
+          <p>Sì. Scegliamo i componenti in base a come userai il computer e al budget, poi lo assembliamo, lo configuriamo e lo testiamo prima della consegna.</p>
+        </details>
+        <details>
+          <summary>Quanto costa un sito web?</summary>
+          <p>Dipende da cosa ti serve: il preventivo è gratuito e senza impegno. Dopo la pubblicazione la prima settimana di modifiche è inclusa; se vuoi, possiamo occuparci noi della manutenzione con un abbonamento mensile.</p>
+        </details>
+        <details>
+          <summary>Dominio e hosting sono inclusi?</summary>
+          <p>Il dominio è un costo annuale a parte. L'hosting è incluso per i siti a basso traffico, mentre per quelli ad alto traffico ha un costo mensile. Trovi tutto nel preventivo, senza sorprese.</p>
+        </details>
+        <details>
+          <summary>Posso avere un programma su misura per la mia attività?</summary>
+          <p>Sì. Sviluppiamo applicazioni desktop su misura; abbiamo anche programmi già pronti come Backup Manager, RemindMe, Transcriptor e Calendar Manager.</p>
+        </details>
+      </div>
     </div>
   </section>
 

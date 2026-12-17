@@ -1,0 +1,13 @@
+{
+  "name": "Shard - Hardware & Software",
+  "short_name": "Shard",
+  "lang": "it",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#000000",
+  "theme_color": "#121212",
+  "icons": [
+    { "src": "/img/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "/img/favicon.png", "sizes": "64x64", "type": "image/png" }
+  ]
+}
