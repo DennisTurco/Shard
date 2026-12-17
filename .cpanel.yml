@@ -1,0 +1,8 @@
+---
+# Deploy su cPanel (Git Version Control → Pull or Deploy → Deploy HEAD Commit).
+# Copia in public_html solo i file del sito: risorse/ e README.md restano fuori.
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/rydfzlia/public_html/
+    - /bin/cp -R index.html 404.html .htaccess robots.txt sitemap.xml $DEPLOYPATH
+    - /bin/cp -R css js img fonts $DEPLOYPATH
