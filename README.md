@@ -7,14 +7,22 @@ Sito statico in HTML, CSS e un po' di JavaScript. Niente build, niente dipendenz
 ```
 index.html      pagina unica (servizi, software, lavori, chi siamo, FAQ, contatti)
 404.html        pagina di errore
-css/style.css   tutto lo stile (colori nelle variabili in cima)
-js/main.js      menù mobile e anno nel footer
-img/            logo, simbolo, favicon (foto dei lavori in img/lavori/)
+css/style.css   tutto lo stile (token dello Shard Design System in cima)
+js/main.js      menù mobile, voce attiva, comparsa delle sezioni, luce sul vetro, PC che si monta, anno nel footer
+img/            logo, favicon, anteprima social, icone e schermate dei programmi in img/software/ (…-anteprima.webp, con dati dimostrativi), anteprime dei siti in img/siti/ (1088 × 680, WebP) (foto dei lavori in img/lavori/)
 fonts/          Space Grotesk e Raleway, ospitati in locale
 risorse/        materiale di partenza (logo originale, palette, testo servizi): NON va caricato
 .htaccess       HTTPS, redirect dei vecchi URL WordPress, cache
 robots.txt, sitemap.xml
 ```
+
+## Grafica
+
+Il sito segue lo **Shard Design System**, variante *espressiva* scura: il parallelogramma è solo per l'azione principale, il giallo solo per le etichette di marchio, niente pillole né emoji. Il simbolo e le icone sono SVG in cima al `<body>` di `index.html`.
+
+**Quando cambi CSS, JS o favicon** aumenta il numero in `?v=…` (in `index.html` e `404.html`): i browser li tengono in cache e senza il numero nuovo chi è già stato sul sito vedrebbe la pagina con lo stile vecchio.
+
+**Vetro e PC che si monta:** le lame blu sono `.glass-cut` (la luce segue il puntatore), il PC è un SVG in `#pc-su-misura`: ogni pezzo ha `data-lift` (quanto parte in alto) e `data-in` (inizio e fine della discesa, da 0 a 1 dello scorrimento). Con `prefers-reduced-motion` o senza JS è tutto fermo e leggibile.
 
 ## Provarlo in locale
 
@@ -40,7 +48,6 @@ Quando il sito nuovo funziona, il database di WordPress si può eliminare da *My
 ## Da completare
 
 - Indirizzo email dei contatti (ora `info@shardpc.it`: verificare che la casella esista)
-- Telefono / WhatsApp (commentati nella sezione Contatti)
 - Foto dei lavori (galleria commentata nella sezione Lavori)
 - Sezione «I nostri collaboratori» (commentata in Chi siamo)
 
